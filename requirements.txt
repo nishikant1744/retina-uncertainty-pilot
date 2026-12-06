@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+huggingface_hub
+numpy
+pandas
+scikit-learn
+scipy
+opencv-python
+matplotlib
+joblib
