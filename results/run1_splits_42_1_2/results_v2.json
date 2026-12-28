@@ -1,0 +1,74 @@
+{
+  "quick_test": false,
+  "split_seeds": [
+    42,
+    1,
+    2
+  ],
+  "n_models": 5,
+  "epochs": 8,
+  "img_size": 384,
+  "batch_size": 24,
+  "lr": 0.0003,
+  "alpha": 0.1,
+  "alpha_referable": 0.05,
+  "alarm_quantile": 0.95,
+  "n_pca": 32,
+  "n_boot": 1000,
+  "groups": {
+    "n_images": 3662,
+    "hash_threshold_used": 3,
+    "similar_groups": 181,
+    "images_in_similar_groups": 398,
+    "largest_similar_group": 6,
+    "exact_copy_groups": 123,
+    "images_in_exact_copy_groups": 251,
+    "exact_copy_groups_with_different_grades": 30,
+    "exact_copy_groups_with_different_referable_label": 6
+  },
+  "thresholds": {
+    "42": {
+      "standard": 0.3000994324684143,
+      "mondrian": {
+        "0": 0.3999369144439697,
+        "1": 0.4519389867782593
+      }
+    },
+    "1": {
+      "standard": 0.3689209222793579,
+      "mondrian": {
+        "0": 0.45804595947265625,
+        "1": 0.5062752962112427
+      }
+    },
+    "2": {
+      "standard": 0.25234365463256836,
+      "mondrian": {
+        "0": 0.13211026787757874,
+        "1": 0.4884933829307556
+      }
+    }
+  },
+  "test_sizes": {
+    "1": {
+      "n": 550,
+      "referable": 224
+    },
+    "2": {
+      "n": 554,
+      "referable": 226
+    },
+    "42": {
+      "n": 546,
+      "referable": 222
+    }
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30",
+    "sklearn": "1.6.1",
+    "gpu": "Tesla T4"
+  }
+}

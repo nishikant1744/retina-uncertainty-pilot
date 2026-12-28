@@ -1,0 +1,16 @@
+condition,Image statistics,Ensemble disagreement,Fine-tuned features,ImageNet features (frozen),RETFound features (frozen)
+Defocus blur (σ px) 2,0.995,0.749,0.737,0.980,0.995
+Defocus blur (σ px) 4,0.997,0.820,0.872,0.999,1.000
+Defocus blur (σ px) 8,0.997,0.822,0.923,1.000,1.000
+Under-exposure (factor) 0.6,0.794,0.511,0.543,0.557,0.809
+Under-exposure (factor) 0.4,0.962,0.563,0.581,0.604,0.951
+Under-exposure (factor) 0.25,0.990,0.653,0.631,0.651,0.994
+Uneven illumination 0.4,0.501,0.501,0.510,0.521,0.665
+Uneven illumination 0.6,0.599,0.512,0.528,0.562,0.836
+Uneven illumination 0.8,0.770,0.539,0.549,0.620,0.950
+JPEG compression (quality) 30,0.457,0.855,0.651,0.997,0.959
+JPEG compression (quality) 15,0.407,0.905,0.814,1.000,0.993
+JPEG compression (quality) 5,0.514,0.928,0.819,1.000,1.000
+Sensor noise (σ) 0.04,1.000,0.693,0.855,0.975,0.869
+Sensor noise (σ) 0.08,1.000,0.843,0.908,0.997,0.984
+Sensor noise (σ) 0.15,1.000,0.874,0.956,1.000,1.000

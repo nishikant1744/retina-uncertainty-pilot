@@ -1,0 +1,122 @@
+{
+  "quick_test": false,
+  "split_seeds": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_models": 5,
+  "epochs": 8,
+  "img_size": 384,
+  "batch_size": 24,
+  "lr": 0.0003,
+  "alpha": 0.1,
+  "alpha_referable": 0.05,
+  "alarm_quantile": 0.95,
+  "n_pca": 32,
+  "n_boot": 1000,
+  "groups": {
+    "n_images": 3662,
+    "hash_threshold_used": 3,
+    "similar_groups": 181,
+    "images_in_similar_groups": 398,
+    "largest_similar_group": 6,
+    "exact_copy_groups": 123,
+    "images_in_exact_copy_groups": 251,
+    "exact_copy_groups_with_different_grades": 30,
+    "exact_copy_groups_with_different_referable_label": 6
+  },
+  "thresholds": {
+    "3": {
+      "standard": 0.41771042346954346,
+      "mondrian": {
+        "0": 0.5434179902076721,
+        "1": 0.44767576456069946
+      }
+    },
+    "4": {
+      "standard": 0.35377752780914307,
+      "mondrian": {
+        "0": 0.4275949001312256,
+        "1": 0.5994101762771606
+      }
+    },
+    "5": {
+      "standard": 0.2895762324333191,
+      "mondrian": {
+        "0": 0.3289951682090759,
+        "1": 0.5297132134437561
+      }
+    },
+    "6": {
+      "standard": 0.3221055269241333,
+      "mondrian": {
+        "0": 0.3221054971218109,
+        "1": 0.48579633235931396
+      }
+    },
+    "7": {
+      "standard": 0.33021706342697144,
+      "mondrian": {
+        "0": 0.33021706342697144,
+        "1": 0.6100952625274658
+      }
+    },
+    "8": {
+      "standard": 0.3291124105453491,
+      "mondrian": {
+        "0": 0.2844109833240509,
+        "1": 0.5309352278709412
+      }
+    },
+    "9": {
+      "standard": 0.3787473440170288,
+      "mondrian": {
+        "0": 0.462439626455307,
+        "1": 0.5098301768302917
+      }
+    }
+  },
+  "test_sizes": {
+    "3": {
+      "n": 554,
+      "referable": 224
+    },
+    "4": {
+      "n": 555,
+      "referable": 227
+    },
+    "5": {
+      "n": 546,
+      "referable": 224
+    },
+    "6": {
+      "n": 556,
+      "referable": 229
+    },
+    "7": {
+      "n": 542,
+      "referable": 220
+    },
+    "8": {
+      "n": 548,
+      "referable": 220
+    },
+    "9": {
+      "n": 551,
+      "referable": 227
+    }
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30",
+    "sklearn": "1.6.1",
+    "gpu": "Tesla T4"
+  }
+}
